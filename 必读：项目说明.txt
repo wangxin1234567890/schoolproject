@@ -1,0 +1,23 @@
+
+后端源码：[zhihuixiaoyuan-backend]，启动类：StartApplication
+前端源码：[zhihuixiaoyuan-frontend]，启动命令：npm run serve
+
+
+数据库(MySQL)的连接代码在：zhihuixiaoyuan\src\main\resources\application.yml
+
+
+
+管理员：
+admin	111111
+
+教师：
+t1	1234
+t2	123456
+t3	123456
+
+用户：
+s1	123456
+s2	123456
+s3	123456
+
+
